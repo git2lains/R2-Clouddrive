@@ -28,8 +28,11 @@
         rel="noopener noreferrer">Cloudflare-R2-OSS</a>
     </div> -->
 
-    <div class="powered">Powered by <a href="https://cloudflare.com/" target="_blank"
-        rel="noopener noreferrer">Cloudflare</a></div>
+    <div class="powered">
+      Powered by <a href="https://cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare</a>
+      <span class="powered-sep"> · </span>
+      <a href="https://git2lains.github.io/personal-site" target="_blank" rel="noopener noreferrer" class="author-link">lains</a>
+    </div>
 
     <!-- <div style="margin:10px 0;">© 2025 FlareDrive. All rights reserved.</div> -->
   </footer>
@@ -116,5 +119,11 @@ export default {
 
 .powered a:hover {
   color: #222;
+  text-decoration: underline;
+}
+
+.powered-sep {
+  margin: 0 6px;
+  color: #555;
 }
 </style>
